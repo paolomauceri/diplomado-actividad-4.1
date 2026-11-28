@@ -1,0 +1,22 @@
+# Archivos temporales que crea el script del PDF
+documentos/_manual.html
+documentos/_manual.md
+
+# Borradores, guias y planes personales (no forman parte del manual)
+borradores/
+notas/
+planes/
+guiones/
+para-*/
+GUIA*.md
+guia*.md
+plan*.md
+vista-previa*.pdf
+
+# Basura del sistema y de los editores
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*
+*.tmp
+.vscode/
