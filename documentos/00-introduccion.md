@@ -20,7 +20,8 @@ Cada sección se puede leer por separado. Si el grupo ya está formado y solo ti
 4. Formato y redacción
 5. Citación y referencias
 6. Presentación y defensa
-7. Anexo B: Plantilla de acta de reunión 
+7. Anexo A: Lista de verificación antes de entregar
+8. Anexo B: Plantilla de acta de reunión
 
 ## Cómo se hizo este manual
 
