@@ -26,7 +26,18 @@ if ($LASTEXITCODE -ne 0) { throw 'Fallo la conversion a HTML (revisa que Node.js
 
 $estilo = @'
 <style>
-  @page { size: A4; margin: 2.5cm; }
+  @page {
+    size: A4; margin: 2.5cm;
+    @bottom-center { content: counter(page); font-family: 'Segoe UI', Arial, sans-serif; font-size: 10pt; color: #555; }
+  }
+  @page :first { @bottom-center { content: none; } }
+  /* Portada: el titulo y los datos que van antes de la Introduccion */
+  body > h1:first-child { font-size: 28pt; text-align: center; margin-top: 7cm; margin-bottom: 1.5cm; }
+  body > h1:first-child + p,
+  body > h1:first-child + p + p,
+  body > h1:first-child + p + p + p { text-align: center; font-size: 13pt; }
+  body > h2:first-of-type { page-break-before: always; }
+  a { color: #0b57d0; }
   body { font-family: Georgia, 'Times New Roman', serif; font-size: 12pt; line-height: 1.5; color: #111; }
   h1, h2, h3 { font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.25; }
   h1 { font-size: 22pt; margin-top: 0; }

@@ -4,6 +4,21 @@ Aquí anotamos los cambios importantes de cada versión del manual. El formato e
 
 ## [Sin publicar]
 
+## [1.1] - 2026-12-04
+
+### Agregado
+
+- Anexo A: Lista de verificación antes de entregar.
+- Anexo B: Plantilla de acta de reunión.
+- Apartado "Lo que nos pasó en el camino" en la introducción, con los problemas que tuvimos usando Git y cómo los resolvimos.
+- Enlace al repositorio en la portada y en la introducción.
+
+### Cambiado
+
+- El índice de la introducción ahora incluye los dos anexos.
+- El PDF ahora tiene portada y números de página.
+- PDF del manual regenerado con los anexos.
+
 ## [1.0] - 2026-12-04
 
 ### Agregado
